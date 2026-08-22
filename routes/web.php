@@ -7,6 +7,6 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('users',[UserController::class,'getUsers']);
+Route::get('users',[UserController::class,'users']);
 // Controller With Model
 route::get('students',[StudentController::class,'getStudent']);
